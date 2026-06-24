@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Credentials — NEVER commit these
+.env
+config/secrets.yaml
+
+# Logs and runtime data
+logs/
+*.log
+*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
